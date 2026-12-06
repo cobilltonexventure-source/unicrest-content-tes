@@ -1,0 +1,734 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Terms and Conditions | UNI-CREST</title>
+
+<meta name="description" content="Read the Terms and Conditions governing the use of the UNI-CREST student community platform.">
+
+<style>
+:root {
+  --green: #00864a;
+  --gold: #dfb85a;
+  --navy: #20256f;
+  --background: #f5f7f8;
+  --white: #ffffff;
+  --text: #263238;
+  --muted: #667085;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.tuk-terms-header {
+  background: linear-gradient(135deg, var(--navy), var(--green));
+  color: white;
+  padding: 55px 20px 45px;
+  text-align: center;
+}
+
+.tuk-terms-header h1 {
+  margin: 0 0 10px;
+  font-size: 34px;
+  letter-spacing: 1px;
+}
+
+.tuk-terms-header p {
+  margin: 5px auto;
+  max-width: 700px;
+  color: #f0f5f2;
+}
+
+.tuk-terms-header .effective-date {
+  margin-top: 15px;
+  font-size: 14px;
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.tuk-terms-hero {
+  max-width: 950px;
+  margin: -20px auto 25px;
+  padding: 0 16px;
+}
+
+.tuk-terms-notice {
+  background: #fff8e8;
+  border-left: 5px solid var(--gold);
+  border-radius: 9px;
+  padding: 17px 20px;
+  color: #5c4a20;
+  box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+.tuk-terms-container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 16px 45px;
+}
+
+.tuk-terms-intro {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+.tuk-terms-intro h2 {
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.tuk-terms-quicknav {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+.tuk-terms-quicknav h3 {
+  color: var(--navy);
+  margin: 0 0 13px;
+}
+
+.tuk-terms-nav-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tuk-terms-nav-buttons button {
+  background: #eef6f1;
+  border: 1px solid #d7e9df;
+  color: var(--green);
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.tuk-terms-nav-buttons button:hover {
+  background: var(--green);
+  color: white;
+}
+
+.tuk-terms-card {
+  background: white;
+  border-radius: 11px;
+  margin-bottom: 13px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.035);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.tuk-terms-card h2 {
+  margin: 0;
+  padding: 17px 20px;
+  font-size: 17px;
+  color: var(--navy);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  user-select: none;
+}
+
+.tuk-terms-card h2:hover {
+  background: #f8fbf9;
+}
+
+.tuk-terms-arrow {
+  color: var(--green);
+  font-size: 20px;
+  transition: transform .2s;
+  flex-shrink: 0;
+}
+
+.tuk-terms-card.open .tuk-terms-arrow {
+  transform: rotate(180deg);
+}
+
+.tuk-terms-body {
+  display: none;
+  padding: 0 20px 20px;
+  border-top: 1px solid var(--border);
+  color: #475467;
+}
+
+.tuk-terms-card.open .tuk-terms-body {
+  display: block;
+}
+
+.tuk-terms-body h3 {
+  color: var(--navy);
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.tuk-terms-body ul {
+  padding-left: 23px;
+}
+
+.tuk-terms-body li {
+  margin-bottom: 7px;
+}
+
+.tuk-terms-body strong {
+  color: #344054;
+}
+
+.tuk-terms-agreement {
+  background: white;
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.tuk-terms-agreement h2 {
+  color: var(--navy);
+  margin-top: 0;
+}
+
+.tuk-terms-agreement button {
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.tuk-terms-agreement button:hover {
+  background: #006b3b;
+}
+
+.tuk-terms-footer {
+  background: #17204f;
+  color: white;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+.tuk-terms-footer p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.tuk-terms-footer a {
+  color: var(--gold);
+}
+
+.tuk-terms-top {
+  position: fixed;
+  right: 18px;
+  bottom: 20px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: var(--green);
+  color: white;
+  font-size: 21px;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 3px 12px rgba(0,0,0,.2);
+}
+
+@media(max-width:600px) {
+  .tuk-terms-header {
+    padding: 42px 16px 38px;
+  }
+
+  .tuk-terms-header h1 {
+    font-size: 27px;
+  }
+
+  .tuk-terms-card h2 {
+    font-size: 15px;
+    padding: 15px;
+  }
+
+  .tuk-terms-body {
+    padding: 0 15px 17px;
+  }
+
+  .tuk-terms-nav-buttons button {
+    flex: 1 1 42%;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .tuk-terms-quicknav,
+  .tuk-terms-agreement button,
+  .tuk-terms-top {
+    display: none !important;
+  }
+
+  .tuk-terms-card .tuk-terms-body {
+    display: block !important;
+  }
+
+  .tuk-terms-card {
+    break-inside: avoid;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="tuk-terms-header">
+  <h1>UNI-CREST</h1>
+  <p>Terms and Conditions</p>
+  <p>Guidelines governing the use of the UNI-CREST platform.</p>
+  <div class="effective-date">Effective Date: 7 November 2026</div>
+</header>
+
+<div class="tuk-terms-hero">
+  <div class="tuk-terms-notice">
+    <strong>Important Notice:</strong>
+    UNI-CREST is an independent student community platform. It is not an official website, application or communication channel of the Technical University of Kenya (TUK). References to the university are for informational and community purposes only.
+  </div>
+</div>
+
+<main class="tuk-terms-container">
+
+  <div class="tuk-terms-intro">
+    <h2>Welcome to UNI-CREST</h2>
+    <p>
+      These Terms and Conditions explain the rules and responsibilities
+      that apply when accessing or using UNI-CREST, including its website,
+      mobile application, community features and related services.
+    </p>
+    <p>
+      By creating an account, accessing or using the platform, you
+      acknowledge that you have read and understood these Terms.
+      If you do not agree with them, please discontinue using the platform.
+    </p>
+  </div>
+
+  <div class="tuk-terms-quicknav">
+    <h3>Quick Navigation</h3>
+    <div class="tuk-terms-nav-buttons">
+      <button onclick="scrollToSection('s1')">Acceptance</button>
+      <button onclick="scrollToSection('s2')">Eligibility</button>
+      <button onclick="scrollToSection('s3')">Accounts</button>
+      <button onclick="scrollToSection('s4')">User Conduct</button>
+      <button onclick="scrollToSection('s5')">Content</button>
+      <button onclick="scrollToSection('s6')">Moderation</button>
+    </div>
+  </div>
+
+  <!-- SECTION 1 -->
+  <section class="tuk-terms-card open" id="s1">
+    <h2 onclick="toggle(this)">
+      1. Acceptance of Terms
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        By accessing or using UNI-CREST, you agree to comply with these
+        Terms and Conditions and any applicable laws and regulations.
+      </p>
+      <p>
+        These Terms apply to all visitors, registered users, contributors,
+        businesses and other individuals who access or use the platform.
+      </p>
+      <p>
+        If you disagree with any part of these Terms, you must stop using
+        UNI-CREST.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="tuk-terms-card" id="s2">
+    <h2 onclick="toggle(this)">
+      2. Eligibility to Use the Platform
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST is intended primarily for students and members of the
+        university community, as well as other individuals who have a
+        legitimate interest in its services.
+      </p>
+      <p>
+        By using the platform, you confirm that:
+      </p>
+      <ul>
+        <li>You are legally capable of agreeing to these Terms.</li>
+        <li>You will provide accurate information when registering.</li>
+        <li>You will use the platform for lawful purposes.</li>
+        <li>You will respect other users and the community.</li>
+      </ul>
+      <p>
+        Where a user is below the age of legal majority, their use of the
+        platform must comply with applicable laws and any required
+        parental or guardian consent.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="tuk-terms-card" id="s3">
+    <h2 onclick="toggle(this)">
+      3. User Accounts and Account Security
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        Some UNI-CREST features require you to create an account.
+        You are responsible for maintaining the confidentiality of
+        your login credentials.
+      </p>
+      <p>When creating and using an account, you agree to:</p>
+      <ul>
+        <li>Provide truthful and accurate registration information.</li>
+        <li>Keep your account credentials secure.</li>
+        <li>Notify us if you suspect unauthorized access to your account.</li>
+        <li>Not impersonate another person or use another person's account.</li>
+        <li>Not create accounts for fraudulent or misleading purposes.</li>
+      </ul>
+      <p>
+        You are responsible for activities carried out through your
+        account, except where unauthorized access results from circumstances
+        for which you are not responsible.
+      </p>
+      <p>
+        UNI-CREST may restrict or suspend accounts involved in suspected
+        misuse, fraud or violations of these Terms.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section class="tuk-terms-card" id="s4">
+    <h2 onclick="toggle(this)">
+      4. User Conduct and Acceptable Use
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        Users are expected to maintain respectful and responsible
+        behaviour throughout the platform.
+      </p>
+      <p>You must not use UNI-CREST to:</p>
+      <ul>
+        <li>Harass, threaten, bully or intimidate other users.</li>
+        <li>Publish abusive, hateful or discriminatory material.</li>
+        <li>Share false information intended to mislead or harm others.</li>
+        <li>Engage in fraud, scams, impersonation or deceptive activities.</li>
+        <li>Distribute malware or attempt to compromise platform security.</li>
+        <li>Access accounts or information without authorization.</li>
+        <li>Spam users or repeatedly publish unwanted promotional material.</li>
+        <li>Violate the rights, privacy or safety of other people.</li>
+        <li>Use the platform for any unlawful purpose.</li>
+      </ul>
+      <p>
+        Users are expected to exercise good judgment and respect the
+        rights and dignity of others.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section class="tuk-terms-card" id="s5">
+    <h2 onclick="toggle(this)">
+      5. Posts, Images and User-Submitted Content
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may allow users to publish posts, comments, images,
+        reactions and other forms of content.
+      </p>
+      <p>
+        You remain responsible for the content you submit or publish.
+        You must ensure that you have the necessary rights or permission
+        to share it.
+      </p>
+      <p>You agree not to upload or publish content that:</p>
+      <ul>
+        <li>Infringes another person's copyright or intellectual property.</li>
+        <li>Contains threats, harassment or targeted abuse.</li>
+        <li>Exposes private or confidential information without permission.</li>
+        <li>Contains fraudulent, misleading or harmful material.</li>
+        <li>Violates applicable laws or these Terms.</li>
+      </ul>
+      <p>
+        By submitting content, you grant UNI-CREST permission to host,
+        store, display and distribute that content within the platform
+        as necessary to provide its services.
+      </p>
+      <p>
+        This permission is non-exclusive and limited to operating,
+        maintaining and improving the platform. You retain ownership
+        of content that you own.
+      </p>
+      <p>
+        You should not upload content unless you are comfortable with
+        it being visible to the intended audience of the feature where
+        you publish it.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section class="tuk-terms-card" id="s6">
+    <h2 onclick="toggle(this)">
+      6. Content Moderation and Enforcement
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may review content and user activity to maintain a
+        safe and respectful community.
+      </p>
+      <p>
+        Depending on the circumstances, the platform administrators
+        may take actions including:
+      </p>
+      <ul>
+        <li>Removing content that violates these Terms.</li>
+        <li>Restricting the visibility of certain content.</li>
+        <li>Issuing warnings to users.</li>
+        <li>Temporarily suspending accounts.</li>
+        <li>Permanently disabling accounts in serious or repeated cases.</li>
+        <li>Referring suspected unlawful activity to appropriate authorities.</li>
+      </ul>
+      <p>
+        Where appropriate, users may be given an opportunity to explain
+        or appeal a moderation decision.
+      </p>
+      <p>
+        UNI-CREST does not guarantee that every piece of content will
+        be reviewed before it becomes visible.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 7 -->
+  <section class="tuk-terms-card" id="s7">
+    <h2 onclick="toggle(this)">
+      7. Intellectual Property and Branding
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        The UNI-CREST name, logo, original designs, platform interface,
+        software and other platform materials may be protected by
+        intellectual property laws.
+      </p>
+      <p>
+        You may not reproduce, modify, distribute, sell or commercially
+        exploit UNI-CREST branding or platform materials without
+        appropriate permission.
+      </p>
+      <p>
+        Users retain ownership of original content they create, subject
+        to the permissions granted under these Terms.
+      </p>
+      <p>
+        References to third-party names, logos, institutions or services
+        do not automatically mean that UNI-CREST owns or is affiliated
+        with those entities.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 8 -->
+  <section class="tuk-terms-card" id="s8">
+    <h2 onclick="toggle(this)">
+      8. Privacy and Personal Information
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may collect and process information needed to provide
+        its services, manage accounts, maintain security and support
+        platform functionality.
+      </p>
+      <p>
+        Personal information may include account details, profile
+        information, content submitted by users, device information
+        and relevant service activity.
+      </p>
+      <p>
+        We aim to handle personal information responsibly and in
+        accordance with applicable data protection laws.
+      </p>
+      <p>
+        Our Privacy Policy explains what information may be collected,
+        how it is used, how it may be shared and the choices available
+        to users.
+      </p>
+      <p>
+        Please read our
+        <a href="https://YOUR-USERNAME.github.io/unicrest-privacy-policy/" target="_blank" rel="noopener">
+          Privacy Policy
+        </a>
+        for further information.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 9 -->
+  <section class="tuk-terms-card" id="s9">
+    <h2 onclick="toggle(this)">
+      9. Notifications and Communications
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may send notifications and communications relating
+        to account activity, community interactions, announcements,
+        security matters and platform updates.
+      </p>
+      <p>
+        Depending on your device and settings, notifications may be
+        delivered through in-app messages or push notifications.
+      </p>
+      <p>
+        You may manage notification permissions through your device
+        settings where supported.
+      </p>
+      <p>
+        Important service or security communications may still be
+        necessary for the operation of your account.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 10 -->
+  <section class="tuk-terms-card" id="s10">
+    <h2 onclick="toggle(this)">
+      10. Third-Party Services and External Links
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may rely on third-party services to support certain
+        features, including hosting, authentication, notifications,
+        payments and other technical services.
+      </p>
+      <p>
+        The platform may also contain links to external websites,
+        applications or services.
+      </p>
+      <p>
+        Third-party services operate under their own terms and privacy
+        policies. UNI-CREST does not control every aspect of their
+        operations, availability or security.
+      </p>
+      <p>
+        Users should review the relevant third-party terms before
+        using external services or providing information to them.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 11 -->
+  <section class="tuk-terms-card" id="s11">
+    <h2 onclick="toggle(this)">
+      11. Payments, Fees and Transactions
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        Certain services or features offered through UNI-CREST may
+        involve payments, fees or transactions.
+      </p>
+      <p>
+        Where a payment is required, the applicable amount and payment
+        conditions should be communicated before the transaction is
+        completed.
+      </p>
+      <p>
+        Payments may be processed through third-party payment providers.
+        Their terms and conditions may also apply.
+      </p>
+      <p>
+        Users must provide accurate payment information and must not
+        use stolen, unauthorized or fraudulent payment methods.
+      </p>
+      <p>
+        Payment confirmation, refunds and transaction disputes will
+        be handled according to the terms communicated for the
+        relevant service and applicable law.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 12 -->
+  <section class="tuk-terms-card" id="s12">
+    <h2 onclick="toggle(this)">
+      12. Business Listings and Advertisements
+      <span class="tuk-terms-arrow">⌄</span>
+    </h2>
+    <div class="tuk-terms-body">
+      <p>
+        UNI-CREST may provide features that allow businesses or
+        individuals to publish promotional content, business listings
+        or advertisements.
+      </p>
+      <p>
+        Businesses and advertisers are responsible for ensuring that
+        their information, products, services and claims are accurate
+        and lawful.
+      </p>
+      <p>
+        UNI-CREST may review, approve, reject, suspend or remove
+        promotional content that violates platform rules or applicable
+        requirements.
+      </p>
+      <p>
+        A listing or advertisement on UNI-CREST does not necessarily
+        mean that the platform guarantees, endorses or independently
+        verifies the advertised business, product or service.
+      </p>
+      <p>
+        Users should independently assess businesses and exercise
+        caution before making purchases or entering agreements.
+      </p>
