@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About UNI-CREST</title>
+
+
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --tuk-green: #0E6E3A;
+  --tuk-green-light: #E8F5EC;
+  --tuk-green-icon-bg: #E8F5EC;
+  --tuk-navy: #1F1A5E;
+  --tuk-navy-light: #EFEFFF;
+  --tuk-gold: #C9A961;
+  --tuk-gold-light: #FDF8ED;
+  --tuk-gold-border: #E9E0C3;
+  --bg: #FDF8ED;
+  --card: #FFFFFF;
+  --border: #E9E0C3;
+  --text-main: #1A1A2E;
+  --text-muted: #8A7D5A;
+  --shadow: 0 4px 18px rgba(31,26,94,.08);
+}
+
+body { font-family: Arial, sans-serif; background: var(--bg); color: var(--text-main); }
+
+.about-page { width: 100%; max-width: 700px; margin: auto; padding: 18px 14px 40px; }
+
+/* HEADER */
+.page-header {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 25px;
+    background: white; padding: 14px 16px; border-radius: 16px;
+    border: 1px solid var(--border); border-bottom: 3px solid var(--tuk-gold);
+    box-shadow: var(--shadow);
+}
+.page-header h1 { font-size: 22px; margin-bottom: 4px; color: var(--tuk-navy); font-weight: 800; }
+.page-header p { font-size: 13px; color: var(--text-muted); }
+.back-btn {
+    width: 42px; height: 42px; border: 1px solid var(--border);
+    border-radius: 50%; background: var(--tuk-gold-light);
+    font-size: 22px; line-height: 1; cursor: pointer; color: var(--tuk-navy);
+    display: grid; place-items: center;
+}
+
+/* GENERAL CARDS */
+.about-card {
+    background: var(--card); padding: 20px; border-radius: 16px; margin-bottom: 24px;
+    border: 1px solid var(--border); border-top: 3px solid var(--tuk-green);
+    box-shadow: var(--shadow);
+}
+.about-card h2 { font-size: 17px; margin-bottom: 14px; color: var(--tuk-navy); font-weight: 800; }
+.about-card p { font-size: 14px; line-height: 1.7; color: var(--text-muted); margin-bottom: 12px; }
+.about-card p:last-child { margin-bottom: 0; }
+
+/* SECTION TITLES */
+.content-section { margin-bottom: 25px; }
+.section-title {
+    font-size: 12px; margin-bottom: 14px; color: var(--tuk-navy);
+    text-transform: uppercase; letter-spacing: 0.8px; font-weight: 800; padding-left: 4px;
+}
+
+/* FEATURES */
+.feature-card {
+    display: flex; gap: 14px; background: var(--card); padding: 17px;
+    margin-bottom: 10px; border-radius: 16px;
+    border: 1px solid var(--border); border-left: 3px solid var(--tuk-green);
+    box-shadow: var(--shadow);
+}
+.feature-icon {
+    width: 44px; height: 44px; min-width: 44px; border-radius: 50%;
+    background: var(--tuk-green-light); color: var(--tuk-green);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 21px; border: 1px solid var(--border);
+}
+.feature-card h3 { font-size: 14.5px; margin-bottom: 6px; color: var(--tuk-navy); font-weight: 800; }
+.feature-card p { color: var(--text-muted); font-size: 13px; line-height: 1.55; }
+
+/* PURPOSE */
+.purpose-card { text-align: center; border-left: 4px solid var(--tuk-gold); border-top: 1px solid var(--border); }
+.purpose-text { font-size: 14.5px !important; line-height: 1.8 !important; color: var(--text-main) !important; }
+
+/* VALUES */
+.value-item {
+    background: var(--card); padding: 16px; margin-bottom: 9px; border-radius: 12px;
+    border: 1px solid var(--border); border-left: 4px solid var(--tuk-green);
+    box-shadow: var(--shadow);
+}
+.value-item strong { display: block; font-size: 14px; margin-bottom: 5px; color: var(--tuk-navy); font-weight: 800; }
+.value-item p { color: var(--text-muted); font-size: 13px; line-height: 1.5; }
+
+/* DISCLAIMER */
+.disclaimer {
+    background: var(--tuk-gold-light); border: 1px solid var(--tuk-gold-border);
+    border-radius: 14px; padding: 18px; margin-bottom: 25px;
+}
+.disclaimer h2 { font-size: 14px; margin-bottom: 8px; color: rgb(238, 31, 9); font-weight: 800; }
+.disclaimer p { font-size: 12px; line-height: 1.6; color: firebrick; }
+
+/* FOOTER */
+footer { text-align: center; padding: 20px 10px 30px; color: var(--text-muted); font-size: 11px; line-height: 1.7; }
+
+@media (max-width: 480px) {
+    .about-page { padding: 14px 12px 30px; }
+    .page-header h1 { font-size: 20px; }
+    .about-card { padding: 17px; }
+    .feature-card { padding: 14px; }
+    .feature-icon { width: 40px; height: 40px; min-width: 40px; font-size: 19px; }
+}
+        
+    </style>
+</head>
+
+<body>
+
+    <main class="about-page">
+
+        <!-- HEADER -->
+        <header class="page-header">
+
+            <button class="back-btn" onclick="goBack()"></button>
+
+            <div>
+                <h1>About Uni-crestAPP</h1>
+                <p>Learn more about the platform</p>
+            </div>
+
+        </header>
+
+
+        <!-- INTRODUCTION -->
+        <section class="about-card intro-card">
+
+            <h2>About the App</h2>
+
+            <p>
+                This app is a digital platform designed to bring
+                Technical University of Kenya students together in
+                one convenient space.
+            </p>
+
+            <p>
+                It provides a place where students can interact,
+                share opinions, communicate, discover useful
+                information, and stay connected with the wider
+                TUK student community.
+            </p>
+
+        </section>
+
+
+        <!-- WHAT THE APP OFFERS -->
+        <section class="content-section">
+
+            <h2 class="section-title">What the App Offers</h2>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Connect with Students</h3>
+
+                    <p>
+                        Interact with fellow TUK students and build
+                        connections within the student community.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Share Opinions</h3>
+
+                    <p>
+                        Express your views, ideas, experiences, and
+                        perspectives on topics that matter to students.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Student Discussions</h3>
+
+                    <p>
+                        Take part in conversations where students can
+                        exchange ideas, knowledge, and experiences.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Stay Informed</h3>
+
+                    <p>
+                        Access important school-related information
+                        and useful resources from one convenient place.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Discover Campus Information</h3>
+
+                    <p>
+                        Find information about university services,
+                        departments, opportunities, activities, and
+                        other student resources.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Direct Communication</h3>
+
+                    <p>
+                        Communicate with other students through the
+                        app's messaging features.
+                    </p>
+                </div>
+
+            </div>
+
+                 <div class="feature-card">
+                <div>
+                    <h3>Student Community</h3>
+
+                    <p>
+                        Create a space where students can support each
+                        other, exchange knowledge, and stay connected.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div>
+                    <h3>Help & Support</h3>
+
+                    <p>
+                        Access support information, report problems,
+                        and provide feedback or suggestions for
+                        improving the platform.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PURPOSE -->
+        <section class="about-card purpose-card">
+
+            <h2>Our Purpose</h2>
+
+            <p class="purpose-text">
+                To create a connected digital community where TUK
+                students can communicate, share ideas, access useful
+                information, and make their student experience more
+                convenient.
+            </p>
+
+        </section>
+
+
+        <!-- VALUES -->
+        <section class="content-section">
+
+            <h2 class="section-title">Community Values</h2>
+
+
+            <div class="value-item">
+                <strong>Respect</strong>
+                <p> treat other students with respect.</p>
+            </div>
+
+
+            <div class="value-item">
+                <strong>Responsibility</strong>
+                <p>Share information responsibly.</p>
+            </div>
+
+
+            <div class="value-item">
+                <strong>Inclusivity</strong>
+                <p>Give students a welcoming space to participate.</p>
+            </div>
+
+
+            <div class="value-item">
+                <strong>Privacy</strong>
+                <p>
+                    Respect the privacy and personal information
+                    of other users.
+                </p>
+            </div>
+
+
+            <div class="value-item">
+                <strong>Constructive Discussion</strong>
+                <p>
+                    Encourage meaningful and productive conversations.
+                </p>
+            </div>
+
+
+            <div class="value-item">
+                <strong>Student Empowerment</strong>
+                <p>
+                    Give students a platform to express ideas and
+                    participate in their community.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- DISCLAIMER -->
+        <section class="disclaimer">
+
+            <h2>Disclaimer</h2>
+
+            <p>
+                This platform is intended to serve the TUK student
+                community. Unless otherwise stated, it is not an
+                official website or communication channel of
+                The Technical University of Kenya.
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <p>© <span id="currentYear"></span> TUK Student Community</p>
+
+            <p>Built to connect, inform and empower students.</p>
+
+        </footer>
+
+    </main>
+
+
+    <script>
+        "use strict";
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+function goBack() {
+
+    if (window.history.length > 1) {
+        window.history.back();
+    } else {
+        window.location.href = "";
+    }
+
+}
+
+
+/* =========================
+   CURRENT YEAR
+========================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const year = document.getElementById("currentYear");
+
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+
+});
+    </script>
+
+</body>
+</html>
